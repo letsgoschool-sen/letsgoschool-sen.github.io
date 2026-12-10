@@ -1,0 +1,1 @@
+window.SIMPLIFY_GOT&&SIMPLIFY_GOT("c015",{"r":["레소토"],"s":[["America International school of Lesotho","Maseru",0],["Maseru Preparatory school","Maseru",0],["Machabeng College International School of Lesotho","Maseru",0]]});

@@ -1,0 +1,17 @@
+{
+  "id": "/",
+  "name": "학교 다시 가는 길",
+  "short_name": "학교 다시 가는 길",
+  "description": "전학·편입학·재취학 안내",
+  "lang": "ko",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fff2c1",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "icon-192.png?2", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png?2", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

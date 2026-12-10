@@ -1,0 +1,1 @@
+window.SIMPLIFY_GOT&&SIMPLIFY_GOT("c043",{"r":["세네갈_감비아"],"s":[["International School of Dakar","다카르",0],["Marina International School in Banjul","반줄",0],["Zenith Preparatory & High School","바카우",0]]});

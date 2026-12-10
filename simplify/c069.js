@@ -1,0 +1,1 @@
+window.SIMPLIFY_GOT&&SIMPLIFY_GOT("c069",{"r":["우크라이나"],"s":[["Kyiv Christian Academy","키이우(kyiv)",0],["Kyiv International School","키이우(kyiv)",0],["Pechersk School International Kyiv","키이우(kyiv)",0],["Kyiv Gymnasium \"Grace\"","키이우(kyiv)",0],["The British International School Ukraine","키이우(kyiv)",0],["Rivne Lyceum(School) No. 13","리브네(Rivne)",0]]});

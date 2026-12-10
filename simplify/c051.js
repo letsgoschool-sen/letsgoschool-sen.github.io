@@ -1,0 +1,1 @@
+window.SIMPLIFY_GOT&&SIMPLIFY_GOT("c051",{"r":["슬로바키아"],"s":[["QSI International School of Bratislava","브라티슬라바",0],["British International School Bratislava","브라티슬라바",0],["Cambridge International School","브라티슬라바",0]]});

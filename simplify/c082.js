@@ -1,0 +1,1 @@
+window.SIMPLIFY_GOT&&SIMPLIFY_GOT("c082",{"r":["카메룬"],"s":[["AMERICAN SCHOOL OF YAOUNDE","YAOUNDE",0]]});

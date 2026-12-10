@@ -1,0 +1,1 @@
+window.SIMPLIFY_GOT&&SIMPLIFY_GOT("c023",{"r":["모리셔스"],"s":[["Clavis International Primary SCHOOL","MOKA",0],["Le Bocage International School (Boys & Girls)","MOKA",0],["Orchard Kids Pre-Primary and Primary School of Excellence","Highlands",0]]});

@@ -1,0 +1,1 @@
+window.SIMPLIFY_GOT&&SIMPLIFY_GOT("c067",{"r":["요르단"],"s":[["American Community School","Amman",0],["International Community School","Amman",0],["Modern American School","Amman",0],["Roy & Dora Whitman Academy","Amman",0],["Canadian International School Amman","Amman",0],["King’s Academy","Madaba",0]]});
