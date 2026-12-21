@@ -1,0 +1,1 @@
+window.SIMPLIFY_GOT&&SIMPLIFY_GOT("c089",{"r":["콩고 킨샤사","베냉"],"s":[["The American School of Kinshasa(TASOK)","킨샤사",0],["Jewels International School of Kinshasa","킨샤사",0],["Institut Aurora","킨샤사",0],["Lycée français Réne Descartes de Kinshasa","킨샤사",0],["Ecole Les Mille Pattes","Cotonou",1],["EFE Montaigne Cotonou","Cotonou",1],["The English International School","Cotonou",1]]});

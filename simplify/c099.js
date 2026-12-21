@@ -1,0 +1,1 @@
+window.SIMPLIFY_GOT&&SIMPLIFY_GOT("c099",{"r":["파라과이"],"s":[["주파라과이한국학교","아순시온",0],["Escuela Básica N° 1171 \"The American School of Asunción\"","아순시온",0],["Colegio Americano de Asunción","아순시온",0]]});

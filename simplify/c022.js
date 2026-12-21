@@ -1,0 +1,1 @@
+window.SIMPLIFY_GOT&&SIMPLIFY_GOT("c022",{"r":["모로코"],"s":[["Rabat American School","라바트(Rabat)",0],["Lycee Francais Leon l'Africain Rabat","라바트(Rabat)",0],["Casablanca American School","카사블랑카(Casablanca)",0]]});

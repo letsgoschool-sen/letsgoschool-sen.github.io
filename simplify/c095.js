@@ -1,0 +1,1 @@
+window.SIMPLIFY_GOT&&SIMPLIFY_GOT("c095",{"r":["투르크메니스탄"],"s":[["QSI-AIS Ashgabat International School (Quality Schools International - Ashgabat International School)","",0],["Joint Turkmen-Russian Secondary School named after A.S. Pushkin","",0]]});
